@@ -1,0 +1,67 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1321"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 70) rotate(25) scale(360 180)">
+      <stop stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 250) rotate(-15) scale(380 190)">
+      <stop stop-color="#F472B6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="18.5" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Top accent bar -->
+  <rect x="56" y="42" width="108" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Status pill -->
+  <rect x="920" y="34" width="224" height="32" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <circle cx="942" cy="50" r="5" fill="#F472B6"/>
+  <text x="958" y="55" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em">TOKEN STATUS: LOW</text>
+
+  <!-- Main Title -->
+  <text x="56" y="138" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="68" font-weight="800" letter-spacing="-0.02em">kiwamig</text>
+  <text x="366" y="134" fill="#38BDF8" font-family="'Consolas', 'Courier New', monospace" font-size="26" font-weight="700">@kiwami_gg</text>
+
+  <!-- Subtitle -->
+  <text x="58" y="186" fill="#CBD5E1" font-family="'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif" font-size="22" font-weight="600">
+    AI Slopper / 毎日ギュられ顔。
+  </text>
+
+  <!-- Quote box -->
+  <rect x="56" y="214" width="660" height="58" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+  <text x="78" y="249" fill="#94A3B8" font-family="'Consolas', 'Courier New', monospace" font-size="17">
+    <tspan fill="#38BDF8">$</tspan> echo <tspan fill="#F8FAFC">"Slopからはじめよ"</tspan> <tspan fill="#64748B"># AI / Agents / 3D / XR / Prototyping</tspan>
+  </text>
+
+  <!-- Decorative right-side geometric motif -->
+  <g opacity="0.9">
+    <rect x="850" y="112" width="294" height="160" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.5"/>
+    <circle cx="874" cy="134" r="5" fill="#EF4444"/>
+    <circle cx="892" cy="134" r="5" fill="#F59E0B"/>
+    <circle cx="910" cy="134" r="5" fill="#10B981"/>
+    <text x="872" y="172" fill="#94A3B8" font-family="'Consolas', 'Courier New', monospace" font-size="13">role:    <tspan fill="#38BDF8">"AI Slopper"</tspan></text>
+    <text x="872" y="196" fill="#94A3B8" font-family="'Consolas', 'Courier New', monospace" font-size="13">focus:   <tspan fill="#A78BFA">["AI", "3D", "XR"]</tspan></text>
+    <text x="872" y="220" fill="#94A3B8" font-family="'Consolas', 'Courier New', monospace" font-size="13">motto:   <tspan fill="#F472B6">"Slopからはじめよ"</tspan></text>
+    <text x="872" y="244" fill="#94A3B8" font-family="'Consolas', 'Courier New', monospace" font-size="13">muse:    <tspan fill="#FBBF24">"token depleted..."</tspan></text>
+  </g>
+</svg>
