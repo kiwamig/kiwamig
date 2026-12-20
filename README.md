@@ -20,33 +20,42 @@
 > AI Slopper / 毎日ギュられ顔。  
 > もぅﾏﾁﾞ無理。ｩﾁいつもMuseトークン枯渇してる。
 
-最新AIモデル・AIエージェント・3D/XR・クリエイティブコーディングを触りながら、思いついたアイデアを高速にプロトタイピングしています。  
-まずは小さく・雑に・速く形にするところから始めるスタイルで、日々実験と検証を続けています。
+AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプロトタイピングしています。  
+最新モデルやエージェントを使った実験から、インタラクティブなWeb3D・空間表現・業務効率化ツールまで「まず動かす」スタイルで幅広く制作しています。
 
 ---
 
-## 🚀 Focus Areas
+## 🧭 Skill Set & What I Build
 
-- **🤖 AI & Autonomous Agents**  
-  最新LLMモデルの検証、Remote Agents（Antigravityなど）を活用した開発ワークフローの実験、AI駆動プロトタイピング
-- **🎮 3D / XR / Interactive Tech**  
-  DCCツール（Blender など）、ゲームエンジン（Unity / Unreal Engine）、WebGL / Three.js、Gaussian Splatting、空間インタラクション
-- **⚡ Rapid Prototyping & Tooling**  
-  コンピュータビジョン（MediaPipe など）、Webアプリ、業務効率化・自動化ツールの実験開発
+| Domain | Focus / Capabilities |
+| :--- | :--- |
+| **🤖 AI & Sensing** | AIエージェント活用・LLM検証 / AIアバター対話 / Computer Vision（MediaPipeによる姿勢・動作解析、視線追跡） / 音声処理 |
+| **🧊 3D / XR & Visuals** | WebGL（Three.js / Babylon.js） / 3D Gaussian Splatting / Unity（AR・インタラクティブ開発） / Unreal Engine 5（映像・空間表現） / Blender（Python・MCP連携） |
+| **🌐 Web & Interactive** | TypeScript / JavaScript / React / HTML・CSS によるWebアプリ・マップ・インタラクティブサイト・配信オーバーレイ制作 |
+| **⚙️ Automation & DX** | Python / Google Apps Script（Google Workspace連携）による業務自動化・帳票処理・フォーム自動化・ウェアラブル/センサー連携プロトタイプ |
 
 ---
 
-## 🛠️ Tech & Tools
+## 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/AI_Agents-Experiments-6366F1?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-</p>
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**3D / XR / Frameworks & Tools**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Babylon.js](https://img.shields.io/badge/Babylon.js-BB464B?style=flat-square&logo=babylondotjs&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
