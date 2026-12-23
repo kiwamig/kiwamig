@@ -8,6 +8,9 @@
     <a href="https://github.com/kiwamig">
       <img src="https://img.shields.io/badge/GitHub-kiwamig-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub kiwamig" />
     </a>
+    <a href="https://shop-growth-journal.pages.dev/">
+      <img src="https://img.shields.io/badge/Blog-AI_×_eBay_グロースラボ-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="AI × eBay グロースラボ" />
+    </a>
   </p>
 </div>
 
@@ -22,6 +25,18 @@
 
 AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプロトタイピングしています。  
 最新モデルやエージェントを使った実験から、インタラクティブなWeb3D・空間表現・業務効率化ツールまで「まず動かす」スタイルで幅広く制作しています。
+
+---
+
+## 🚀 Active Project — eBay × Muse
+
+### [AI × eBay グロースラボ](https://shop-growth-journal.pages.dev/)
+
+AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × グロース実践ブログ** を運営しています。
+
+- **取り組み内容**: 競合の送料込み総額分析・利益計算・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな数字と失敗も含めて記録・公開中
+- **URL**: [https://shop-growth-journal.pages.dev/](https://shop-growth-journal.pages.dev/)
+- **Tech**: Astro / Cloudflare Pages
 
 ---
 
@@ -56,6 +71,8 @@ AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプ�
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 
 ---
 
@@ -73,5 +90,6 @@ token_remaining: "0% (always)"
 
 ## 🔗 Links
 
+- **Blog（AI × eBay グロースラボ）**: [shop-growth-journal.pages.dev](https://shop-growth-journal.pages.dev/)
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
