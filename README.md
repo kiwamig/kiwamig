@@ -90,6 +90,6 @@ token_remaining: "0% (always)"
 
 ## 🔗 Links
 
-- **Blog（越境Muse｜AI × eBay輸出の半自動化・実数値レポート）**: [ekkyomuse.com](https://ekkyomuse.com/)
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
+- **Blog（越境Muse｜AI × eBay輸出の半自動化レポ）**: [ekkyomuse.com](https://ekkyomuse.com/)
