@@ -92,4 +92,4 @@ token_remaining: "0% (always)"
 
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
-- **Blog（越境Muse｜AI × eBay輸出の半自動化レポ）**: [ekkyomuse.com](https://ekkyomuse.com/)
+- **Blog（越境Muse）**: [ekkyomuse.com](https://ekkyomuse.com/)
