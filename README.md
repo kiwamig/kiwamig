@@ -9,7 +9,7 @@
       <img src="https://img.shields.io/badge/GitHub-kiwamig-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub kiwamig" />
     </a>
     <a href="https://shop-growth-journal.pages.dev/">
-      <img src="https://img.shields.io/badge/Blog-AI_×_eBay_グロースラボ-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="AI × eBay グロースラボ" />
+      <img src="https://img.shields.io/badge/Blog-越境Muse_(AI×eBay輸出)-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="越境Muse｜AI × eBay輸出の半自動化・実数値レポート" />
     </a>
   </p>
 </div>
@@ -30,11 +30,11 @@ AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプ�
 
 ## 🚀 Active Project — eBay × Muse
 
-### [AI × eBay グロースラボ](https://shop-growth-journal.pages.dev/)
+### [越境Muse｜AI × eBay輸出の半自動化・実数値レポート](https://shop-growth-journal.pages.dev/)
 
-AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × グロース実践ブログ** を運営しています。
+AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × 半自動化・実数値レポートブログ** を運営しています。
 
-- **取り組み内容**: 競合の送料込み総額分析・利益計算・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな数字と失敗も含めて記録・公開中
+- **取り組み内容**: 競合の送料込み総額分析・利益計算・出品リミット管理・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな実数値と失敗も含めて記録・公開中
 - **URL**: [https://shop-growth-journal.pages.dev/](https://shop-growth-journal.pages.dev/)
 - **Tech**: Astro / Cloudflare Pages
 
@@ -90,6 +90,6 @@ token_remaining: "0% (always)"
 
 ## 🔗 Links
 
-- **Blog（AI × eBay グロースラボ）**: [shop-growth-journal.pages.dev](https://shop-growth-journal.pages.dev/)
+- **Blog（越境Muse｜AI × eBay輸出の半自動化・実数値レポート）**: [shop-growth-journal.pages.dev](https://shop-growth-journal.pages.dev/)
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
