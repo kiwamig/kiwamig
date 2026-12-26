@@ -104,7 +104,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Local LLM](https://img.shields.io/badge/Local_LLM-111827?style=flat-square&logo=ollama&logoColor=white)
 
-**Communication Tools**  
+**Communication**  
 ![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
