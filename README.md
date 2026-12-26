@@ -96,6 +96,18 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white)
+![CLIP STUDIO PAINT](https://img.shields.io/badge/CLIP_STUDIO_PAINT-2B2D42?style=flat-square&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square&logo=openai&logoColor=white)
+![Meta MUSE](https://img.shields.io/badge/Meta_MUSE-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Local LLM](https://img.shields.io/badge/Local_LLM-111827?style=flat-square&logo=ollama&logoColor=white)
+
+**Communication Tools**  
+![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 ---
 
