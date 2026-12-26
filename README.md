@@ -32,7 +32,7 @@ AI駆動で自分の業務改善をする事に留まらず、
 
 ## 🐥 Active Projects
 
-### 1. [越境Muse｜AI × eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
+### 1. [越境Muse｜eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
 
 AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × 半自動化・実数値レポートブログ** を運営しています。
 
@@ -55,7 +55,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 - **ステータス**: 現在公開に向けて準備中（近日公開予定）
 - **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
-### 3. [スイートキッス女子（@sweetkiss_girls）｜AI×創作・Instagram運用](https://www.instagram.com/sweetkiss_girls/)
+### 3. [スイートキッス女子（@sweetkiss_girls）｜Instagram運用](https://www.instagram.com/sweetkiss_girls/)
 
 チェリオの名作飲料『スイートキッス』を愛するオリジナル2人組バーチャルユニット **「スイートキッス女子」** のキャラクター企画・世界観構築と、Instagramでの継続的なコンテンツ発信を行っています。
 
