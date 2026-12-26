@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="28" role="img" aria-label="INSTAGRAM: @SWEETKISS_GIRLS">
   <title>INSTAGRAM: @SWEETKISS_GIRLS</title>
   <g shape-rendering="crispEdges">
-    <rect width="102" height="28" fill="#FDE047"/>
+    <rect width="102" height="28" fill="#555555"/>
     <rect x="102" width="154" height="28" fill="#FFD600"/>
   </g>
   <!-- Instagram glyph -->
-  <g transform="translate(10, 7)" fill="none" stroke="#007A33" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(10, 7)" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
     <rect x="1" y="1" width="12" height="12" rx="3.4"/>
     <circle cx="7" cy="7" r="2.75"/>
-    <circle cx="10.4" cy="3.6" r="0.6" fill="#007A33" stroke="none"/>
+    <circle cx="10.4" cy="3.6" r="0.6" fill="#FFFFFF" stroke="none"/>
   </g>
-  <g fill="#007A33" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10.5">
-    <text x="61" y="17.8" text-anchor="middle" letter-spacing="0.8">INSTAGRAM</text>
-    <text x="179" y="17.8" text-anchor="middle" font-weight="bold" letter-spacing="0.6">@SWEETKISS_GIRLS</text>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10.5">
+    <text x="61" y="17.8" text-anchor="middle" fill="#FFFFFF" letter-spacing="0.8">INSTAGRAM</text>
+    <text x="179" y="17.8" text-anchor="middle" fill="#007A33" font-weight="bold" letter-spacing="0.6">@SWEETKISS_GIRLS</text>
   </g>
 </svg>
