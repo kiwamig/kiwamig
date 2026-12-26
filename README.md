@@ -66,7 +66,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 
 - **取り組み内容**: 衣装やモチーフ（イエローパーカー×リップロゴ×迷彩アイテム等）の一貫性を保ちつつ、アニメ調イラスト・ショートアニメーション（Reels）・フィギュア風3D・手描きスケッチ調・ポップアートまで多彩な表現を検証・発信（累計120投稿以上）
 - **Instagram**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/)
-- **Focus**: Generative AI / Image & Video Editing / Character Consistency / SNS Branding
+- **Focus**: Generative AI / Image & Video Editing /  SNS Branding
 
 <p align="center">
   <a href="https://www.instagram.com/sweetkiss_girls/">
