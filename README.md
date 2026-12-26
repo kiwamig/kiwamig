@@ -54,18 +54,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 
 ---
 
-## 🧭 Skill Set & What I Build
-
-| Domain | Focus / Capabilities |
-| :--- | :--- |
-| **🤖 AI & Sensing** | AIエージェント活用・LLM検証 / AIアバター対話 / Computer Vision（MediaPipeによる姿勢・動作解析、視線追跡） / 音声処理 |
-| **🧊 3D / XR & Visuals** | WebGL（Three.js / Babylon.js） / 3D Gaussian Splatting / Unity（AR・インタラクティブ開発） / Unreal Engine 5（映像・空間表現） / Blender（Python・MCP連携） |
-| **🌐 Web & Extensions** | TypeScript / JavaScript / React / Astro によるWebアプリ・メディアサイト・配信オーバーレイ制作 / Chrome拡張機能（Manifest V3・Canvas画像出力・多言語対応） / SEO・AI検索最適化（`llms.txt`・構造化データ） |
-| **⚙️ Automation & DX** | Python / Google Apps Script（Google Workspace連携）による業務自動化・帳票処理・フォーム自動化 / 越境EC（eBay）半自動化ワークフロー / Cloudflare（Pages / Workers）運用・ウェアラブル/センサー連携 |
-
----
-
-## 🛠️ Tech Stack
+## 🛠️ Skill Set & Tech Stack
 
 **Languages**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -75,7 +64,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**3D / XR / Frameworks & Tools**  
+**Frameworks & Tools**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Babylon.js](https://img.shields.io/badge/Babylon.js-BB464B?style=flat-square&logo=babylondotjs&logoColor=white)
