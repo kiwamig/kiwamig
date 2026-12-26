@@ -38,9 +38,9 @@ AI駆動で自分の業務改善をする事に留まらず、
 
 ### 1. [越境Muse｜eBay輸出の自動化・実数値レポート](https://ekkyomuse.com/)
 
-AIエージェント（**Muse**）と取り組んでいる **eBay無在庫輸出自動化PJの実数値レポートブログ** を運営しています。
+AIエージェント（**Muse**）と協働して取り組んでいる **越境EC（eBay輸出）の調査・運用半自動化 × 実数値レポートメディア** を運営しています。
 
-- **取り組み内容**: 競合の送料込み総額分析・利益計算・出品リミット管理・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな実数値と失敗も含めて記録・公開中
+- **取り組み内容**: 競合の送料込み総額分析・利益計算・出品管理・アナリティクス検証（インプレッション / CTR）・国際規制チェックなどをAIと分担し、日々の実数値と改善プロセス（失敗含む）を記録・公開中
 - **主な機能・工夫**: 静的英語（`/en/`）版＋IP自動判定による8言語切替、`hreflang` / 構造化データ / `llms.txt` によるSEO・AI検索最適化
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
@@ -56,16 +56,17 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
   - **ダウンタイム & サーバー障害検知**: `status.epicgames.com` 連携によるリアルタイム監視・復旧通知
   - **マップ・競技・ショップ・履歴書**: カスタム降下ゾーン描画＆チーム用ラベル付きマップ画像出力、競技大会スケジュール（カレンダー連携・リマインダー）、アイテムショップ＆スキン検索、フォートナイト履歴書作成、動画 PiP 視聴
   - **多言語対応・カスタマイズ**: 7言語対応（デフォルト: English）、ポップアウト／フルスクリーン対応、表示・通知設定の個別カスタマイズ、クリエイターサポート連携（基本無料）
-- **URL**: [Chrome ウェブストアでインストール](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp)
+- **URL**: [Chrome ウェブストアでインストール](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp) ／ [プライバシーポリシー](./fn-pocket-privacy.md)
+- **補足**: 非公式ファンメイドツール（Chrome ウェブストア審査通過・公開済み／個人データ収集なし）
 - **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
 ### 3. [スイートキッス女子｜Instagram運用](https://www.instagram.com/sweetkiss_girls/)
 
-チェリオの名作飲料『スイートキッス』を愛する非公式バーチャルユニット **「スイートキッス女子」** のキャラクター企画・世界観構築と、Instagramでの継続的なコンテンツ発信を行っています。
+チェリオの名作飲料『スイートキッス』を愛する非公式バーチャルユニット **「スイートキッス女子」** の企画・世界観構築を通じ、生成AIによる **キャラクター一貫性とマルチスタイル表現の検証** として Instagram を継続運用しています。
 
-- **取り組み内容**: キャラクターの一貫性（イエローパーカー×リップロゴ×迷彩アイテムなど）を維持しつつ、生成AIを軸にアニメ調イラスト・ショートアニメーション（Reels）・フィギュア風3D・手描きスケッチ調・ポップアートまで多彩な表現アプローチを検証・展開（累計120投稿以上）
+- **取り組み内容**: 衣装やモチーフ（イエローパーカー×リップロゴ×迷彩アイテム等）の一貫性を保ちつつ、アニメ調イラスト・ショートアニメーション（Reels）・フィギュア風3D・手描きスケッチ調・ポップアートまで多彩な表現を検証・発信（累計120投稿以上）
 - **Instagram**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/)
-- **Focus**: Generative AI / Editing Images & Videos / Character Consistency / SNS Branding
+- **Focus**: Generative AI / Image & Video Editing / Character Consistency / SNS Branding
 
 <p align="center">
   <a href="https://www.instagram.com/sweetkiss_girls/">
