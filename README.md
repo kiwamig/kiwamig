@@ -108,6 +108,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 ![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+（![Google Meet](https://img.shields.io/badge/Google_Meet-00897B?style=flat-square&logo=googlemeet&logoColor=white) ![Messenger](https://img.shields.io/badge/Messenger-00B2FF?style=flat-square&logo=messenger&logoColor=white) ![Teams](https://img.shields.io/badge/Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)）
 
 ---
 
