@@ -12,7 +12,7 @@
       <img src="https://img.shields.io/badge/Blog-越境Muse_(AI×eBay輸出)-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="越境Muse｜AI × eBay輸出の半自動化・実数値レポート" />
     </a>
     <a href="https://www.instagram.com/sweetkiss_girls/">
-      <img src="https://img.shields.io/badge/Instagram-@sweetkiss__girls-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @sweetkiss_girls" />
+      <img src="./assets/badge-sweetkiss.svg" alt="Instagram @sweetkiss_girls" height="28" />
     </a>
   </p>
 </div>
