@@ -16,7 +16,7 @@
 
 ---
 
-## 👋 About Me
+## 🐥 About Me
 日頃はデジタルマーケティング用のコンテンツ制作を行う個人事業主をしています。
 AI駆動で自分の業務改善をする事に留まらず、
 ノウハウがない新規事業を最初からAIに委任して半自動化、
@@ -27,7 +27,7 @@ AI駆動で自分の業務改善をする事に留まらず、
 
 ---
 
-## 🚀 Active Projects
+## 🐥 Active Projects
 
 ### 1. [越境Muse｜AI × eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
 
@@ -54,7 +54,7 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 
 ---
 
-## 🛠️ Skill Set & Tech Stack
+## 🐥 Skill Set & Tech Stack
 
 **Languages**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
