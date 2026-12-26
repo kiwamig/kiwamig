@@ -55,13 +55,13 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 - **ステータス**: 現在公開に向けて準備中（近日公開予定）
 - **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
-### 3. [スイートキッス女子（@sweetkiss_girls）｜AIバーチャルユニット・Instagram運用](https://www.instagram.com/sweetkiss_girls/)
+### 3. [スイートキッス女子（@sweetkiss_girls）｜AI×創作・Instagram運用](https://www.instagram.com/sweetkiss_girls/)
 
-チェリオの名作飲料『スイートキッス』を愛するオリジナル2人組バーチャルユニット **「スイートキッス女子」** のキャラクター企画・世界観構築と、Instagram / Threads での継続的なコンテンツ発信を行っています。
+チェリオの名作飲料『スイートキッス』を愛するオリジナル2人組バーチャルユニット **「スイートキッス女子」** のキャラクター企画・世界観構築と、Instagramでの継続的なコンテンツ発信を行っています。
 
 - **取り組み内容**: キャラクターの一貫性（イエローパーカー×リップロゴ×迷彩アイテムなど）を維持しつつ、生成AIを軸にアニメ調イラスト・ショートアニメーション（Reels）・フィギュア風3D・手描きスケッチ調・ポップアートまで多彩な表現アプローチを検証・展開（累計120投稿以上）
-- **Instagram**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/) / **Threads**: [@sweetkiss_girls](https://www.threads.com/@sweetkiss_girls)
-- **Focus**: Generative AI（Illustration / Animation / Video） / Character Consistency / SNS Branding
+- **Instagram**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/)
+- **Focus**: Generative AI（Illustration / Animation / Video）/ Editing images and videos / Character Consistency / SNS Branding
 
 <p align="center">
   <a href="https://www.instagram.com/sweetkiss_girls/">
