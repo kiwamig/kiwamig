@@ -31,7 +31,7 @@ AI駆動で自分の業務改善をする事に留まらず、
 
 ---
 
-## 🐥 Active Projects
+## 🐥 Public Projects
 
 ### 1. [越境Muse｜eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
 
