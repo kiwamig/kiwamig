@@ -28,15 +28,29 @@ AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプ�
 
 ---
 
-## 🚀 Active Project — eBay × Muse
+## 🚀 Active Projects
 
-### [越境Muse｜AI × eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
+### 1. [越境Muse｜AI × eBay輸出の半自動化・実数値レポート](https://ekkyomuse.com/)
 
 AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × 半自動化・実数値レポートブログ** を運営しています。
 
 - **取り組み内容**: 競合の送料込み総額分析・利益計算・出品リミット管理・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな実数値と失敗も含めて記録・公開中
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
+
+### 2. FN Pocket — Fortnite 向け Chrome 拡張機能（準備中・近日公開）
+
+![Status: Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-FF9900?style=flat-square)
+
+Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）を開発中です。
+
+- **主な機能**:
+  - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・PNG画像保存＆SNS共有
+  - **ダウンタイム & サーバー障害検知**: `status.epicgames.com` 連携によるリアルタイム監視・復旧通知
+  - **マップ・競技・ショップ・履歴書**: マップ＆降下ブリーフィング、競技大会スケジュール（カレンダー連携・リマインダー）、アイテムショップ＆スキン検索、フォートナイト履歴書作成、動画 PiP 視聴
+  - **多言語対応・カスタマイズ**: 7言語対応（デフォルト: English）、表示・通知設定の個別カスタマイズ、クリエイターサポート連携（基本無料）
+- **ステータス**: 現在公開に向けて準備中（近日公開予定）
+- **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas
 
 ---
 
