@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="kiwamig (@kiwami_gg) banner" width="100%" />
-
   <p>
     <a href="https://x.com/kiwami_gg">
       <img src="https://img.shields.io/badge/X-@kiwami__gg-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @kiwami_gg" />
