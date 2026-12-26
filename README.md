@@ -38,11 +38,11 @@ AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸�
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
 
-### 2. FN Pocket — Fortnite 向け Chrome 拡張機能（準備中・近日公開）
+### 2. FN Pocket — Fortniteユーザー向け Chrome拡張機能（準備中・近日公開）
 
 ![Status: Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-FF9900?style=flat-square)
 
-Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）を開発中です。
+Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をゲームユーザー向けに開発中です。
 
 - **主な機能**:
   - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・PNG画像保存＆SNS共有
