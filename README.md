@@ -38,7 +38,7 @@ AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸�
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
 
-### 2. FN Pocket — Fortniteユーザー向け Chrome拡張機能（準備中・近日公開）
+### 2. FN Pocket｜Fortniteユーザー向け Chrome拡張機能（準備中・近日公開）
 
 ![Status: Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-FF9900?style=flat-square)
 
