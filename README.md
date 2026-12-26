@@ -11,6 +11,9 @@
     <a href="https://ekkyomuse.com/">
       <img src="https://img.shields.io/badge/Blog-越境Muse_(AI×eBay輸出)-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="越境Muse｜AI × eBay輸出の半自動化・実数値レポート" />
     </a>
+    <a href="https://www.instagram.com/sweetkiss_girls/">
+      <img src="https://img.shields.io/badge/Instagram-@sweetkiss__girls-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @sweetkiss_girls" />
+    </a>
   </p>
 </div>
 
@@ -52,6 +55,20 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 - **ステータス**: 現在公開に向けて準備中（近日公開予定）
 - **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
+### 3. [スイートキッス女子（@sweetkiss_girls）｜AIバーチャルユニット・Instagram運用](https://www.instagram.com/sweetkiss_girls/)
+
+チェリオの名作飲料『スイートキッス』を愛するオリジナル2人組バーチャルユニット **「スイートキッス女子」** のキャラクター企画・世界観構築と、Instagram / Threads での継続的なコンテンツ発信を行っています。
+
+- **取り組み内容**: キャラクターの一貫性（イエローパーカー×リップロゴ×迷彩アイテムなど）を維持しつつ、生成AIを軸にアニメ調イラスト・ショートアニメーション（Reels）・フィギュア風3D・手描きスケッチ調・ポップアートまで多彩な表現アプローチを検証・展開（累計120投稿以上）
+- **Instagram**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/) / **Threads**: [@sweetkiss_girls](https://www.threads.com/@sweetkiss_girls)
+- **Focus**: Generative AI（Illustration / Animation / Video） / Character Consistency / SNS Branding
+
+<p align="center">
+  <a href="https://www.instagram.com/sweetkiss_girls/">
+    <img src="./assets/sweetkiss-girls-gallery.jpg" alt="スイートキッス女子 (@sweetkiss_girls) 投稿サムネイル一覧" width="100%" />
+  </a>
+</p>
+
 ---
 
 ## 🐥 Skill Set & Tech Stack
@@ -86,3 +103,4 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
 - **越境Muse（Blog）**: [ekkyomuse.com](https://ekkyomuse.com/)
+- **スイートキッス女子（Instagram）**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/)
