@@ -40,7 +40,7 @@ AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸�
 
 ![Status: Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-FF9900?style=flat-square)
 
-Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をゲームユーザー向けに開発中です。
+Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をPCユーザー向けに開発中です。
 
 - **主な機能**:
   - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・アバター/プレイヤー名入りPNG画像保存＆SNS共有
