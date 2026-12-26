@@ -35,6 +35,7 @@ AI・3D/XR・Web・自動化を横断しながら、アイデアを高速にプ�
 AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸出出品 × 半自動化・実数値レポートブログ** を運営しています。
 
 - **取り組み内容**: 競合の送料込み総額分析・利益計算・出品リミット管理・アナリティクス検証（インプレッション / CTR）・国際規制対応などをAIと分担し、日々のリアルな実数値と失敗も含めて記録・公開中
+- **主な機能・工夫**: 静的英語（`/en/`）版＋IP自動判定による8言語切替、`hreflang` / 構造化データ / `llms.txt` によるSEO・AI検索最適化
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
 
@@ -45,12 +46,12 @@ AIパートナー（**Muse**）と協働して取り組む **eBay 無在庫輸�
 Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をゲームユーザー向けに開発中です。
 
 - **主な機能**:
-  - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・PNG画像保存＆SNS共有
+  - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・アバター/プレイヤー名入りPNG画像保存＆SNS共有
   - **ダウンタイム & サーバー障害検知**: `status.epicgames.com` 連携によるリアルタイム監視・復旧通知
-  - **マップ・競技・ショップ・履歴書**: マップ＆降下ブリーフィング、競技大会スケジュール（カレンダー連携・リマインダー）、アイテムショップ＆スキン検索、フォートナイト履歴書作成、動画 PiP 視聴
-  - **多言語対応・カスタマイズ**: 7言語対応（デフォルト: English）、表示・通知設定の個別カスタマイズ、クリエイターサポート連携（基本無料）
+  - **マップ・競技・ショップ・履歴書**: カスタム降下ゾーン描画＆チーム用ラベル付きマップ画像出力、競技大会スケジュール（カレンダー連携・リマインダー）、アイテムショップ＆スキン検索、フォートナイト履歴書作成、動画 PiP 視聴
+  - **多言語対応・カスタマイズ**: 7言語対応（デフォルト: English）、ポップアウト／フルスクリーン対応、表示・通知設定の個別カスタマイズ、クリエイターサポート連携（基本無料）
 - **ステータス**: 現在公開に向けて準備中（近日公開予定）
-- **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas
+- **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
 ---
 
@@ -60,8 +61,8 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 | :--- | :--- |
 | **🤖 AI & Sensing** | AIエージェント活用・LLM検証 / AIアバター対話 / Computer Vision（MediaPipeによる姿勢・動作解析、視線追跡） / 音声処理 |
 | **🧊 3D / XR & Visuals** | WebGL（Three.js / Babylon.js） / 3D Gaussian Splatting / Unity（AR・インタラクティブ開発） / Unreal Engine 5（映像・空間表現） / Blender（Python・MCP連携） |
-| **🌐 Web & Interactive** | TypeScript / JavaScript / React / HTML・CSS によるWebアプリ・マップ・インタラクティブサイト・配信オーバーレイ制作 |
-| **⚙️ Automation & DX** | Python / Google Apps Script（Google Workspace連携）による業務自動化・帳票処理・フォーム自動化・ウェアラブル/センサー連携プロトタイプ |
+| **🌐 Web & Extensions** | TypeScript / JavaScript / React / Astro によるWebアプリ・メディアサイト・配信オーバーレイ制作 / Chrome拡張機能（Manifest V3・Canvas画像出力・多言語対応） / SEO・AI検索最適化（`llms.txt`・構造化データ） |
+| **⚙️ Automation & DX** | Python / Google Apps Script（Google Workspace連携）による業務自動化・帳票処理・フォーム自動化 / 越境EC（eBay）半自動化ワークフロー / Cloudflare（Pages / Workers）運用・ウェアラブル/センサー連携 |
 
 ---
 
@@ -87,18 +88,8 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
-
----
-
-## 📊 Current Status
-
-```yaml
-name: kiwamig
-x_handle: "@kiwami_gg"
-role: AI Slopper
-motto: "Slopからはじめよ"
-token_remaining: "0% (always)"
-```
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
 ---
 
