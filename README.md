@@ -11,6 +11,9 @@
     <a href="https://ekkyomuse.com/">
       <img src="https://img.shields.io/badge/Blog-越境Muse_(AI×eBay輸出)-0064D2?style=for-the-badge&logo=astro&logoColor=white" alt="越境Muse｜AI × eBay輸出の半自動化・実数値レポート" />
     </a>
+    <a href="https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp">
+      <img src="https://img.shields.io/badge/Chrome_Web_Store-FN_Pocket-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FN Pocket on Chrome Web Store" />
+    </a>
     <a href="https://www.instagram.com/sweetkiss_girls/">
       <img src="./assets/badge-sweetkiss.svg" alt="Instagram @sweetkiss_girls" height="28" />
     </a>
@@ -42,18 +45,18 @@ AIエージェント（**Muse**）と取り組んでいる **eBay無在庫輸出
 - **URL**: [https://ekkyomuse.com/](https://ekkyomuse.com/)
 - **Tech**: Astro / Cloudflare Pages
 
-### 2. FN Pocket｜Fortnite PCプレイヤー向け Chrome拡張機能（準備中・近日公開）
+### 2. [FN Pocket｜Fortnite PCプレイヤー向け Chrome拡張機能](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp)
 
-![Status: Coming Soon](https://img.shields.io/badge/Status-Coming_Soon-FF9900?style=flat-square)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-公開中-22C55E?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp)
 
-Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をPCプレイヤー向けに開発中です。
+Fortnite の最新情報をブラウザのポップアップからワンクリックで確認・管理できる、オールインワンの Chrome 拡張機能（Manifest V3）をPCプレイヤー向けに開発・公開しています。
 
 - **主な機能**:
   - **精霊図鑑 & 出現スケジュール**: リアルタイム出現状況・24時間タイムテーブル・コンプリート管理・アバター/プレイヤー名入りPNG画像保存＆SNS共有
   - **ダウンタイム & サーバー障害検知**: `status.epicgames.com` 連携によるリアルタイム監視・復旧通知
   - **マップ・競技・ショップ・履歴書**: カスタム降下ゾーン描画＆チーム用ラベル付きマップ画像出力、競技大会スケジュール（カレンダー連携・リマインダー）、アイテムショップ＆スキン検索、フォートナイト履歴書作成、動画 PiP 視聴
   - **多言語対応・カスタマイズ**: 7言語対応（デフォルト: English）、ポップアウト／フルスクリーン対応、表示・通知設定の個別カスタマイズ、クリエイターサポート連携（基本無料）
-- **ステータス**: 現在公開に向けて準備中（近日公開予定）
+- **URL**: [Chrome ウェブストアでインストール](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp)
 - **Tech**: TypeScript / Chrome Extension (Manifest V3) / HTML5 Canvas / Cloudflare Workers
 
 ### 3. [スイートキッス女子｜Instagram運用](https://www.instagram.com/sweetkiss_girls/)
@@ -117,4 +120,5 @@ Fortnite の最新情報をブラウザのポップアップからワンクリ�
 - **X (Twitter)**: [@kiwami_gg](https://x.com/kiwami_gg)
 - **GitHub**: [github.com/kiwamig](https://github.com/kiwamig)
 - **越境Muse（Blog）**: [ekkyomuse.com](https://ekkyomuse.com/)
+- **FN Pocket（Chrome Web Store）**: [chromewebstore.google.com](https://chromewebstore.google.com/detail/lbbjfjedeamphjgibegcakooljgdoenp)
 - **スイートキッス女子（Instagram）**: [@sweetkiss_girls](https://www.instagram.com/sweetkiss_girls/)
